@@ -1,8 +1,10 @@
 # Turkey Run — Escape Thanksgiving Dinner! 🦃
 
-[![make.fun](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/c/turkey-run-game-01)
-[![rank](https://make.fun/badge/turkey-run-game-01/BIDGDCB/turkey-run-game-01/rank.svg)](https://make.fun/c/turkey-run-game-01)
-[![reward](https://make.fun/badge/turkey-run-game-01/BIDGDCB/turkey-run-game-01/reward.svg)](https://make.fun/c/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/BIDGDCB/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/BIDGDCB/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
+
 
 A complete, original turkey escape game for the [make.fun turkey-run-game-01 competition](https://make.fun/c/turkey-run-game-01). You are a turkey on Thanksgiving morning, and the farmer has plans for you. Outrun him through the farmyard, the barnyard and the kitchen — jump the ovens, fences and hay bales, duck the swinging carving knives, dodge the falling ones, grab corn for points — and run 1000 metres to freedom. Three stumbles and you are dinner.
 
